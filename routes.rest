@@ -4,7 +4,7 @@ GET http://localhost:8080/contacts
 
 
 ### Get contact by id
-GET http://localhost:8080/contacts/622023f642f9ab4cd6e060b3
+GET http://localhost:8080/contacts/68bd81b09498bdf2085f68d2
 
 
 ### Create contact
@@ -12,27 +12,27 @@ POST http://localhost:8080/contacts HTTP/1.1
 content-type: application/json
 
 {
-    "firstName":"Ashley",
-    "lastName":"Weaver",
-    "email":"aWeaver@test.com",
-    "favoriteColor":"Brown",
-    "birthday":"06/19/2000"
+    "firstName":"Patience",
+    "lastName":"lucky",
+    "email":"patience.peace@gmail.com",
+    "favoriteColor":"Purple",
+    "birthday":"12/12/1959"
 }
 
 
 ### PUT contact
-PUT http://localhost:8080/contacts/6220bcb39cd507e920c75a0b HTTP/1.1
+PUT http://localhost:8080/contacts/68ca4d393beba94f75376301 HTTP/1.1
 content-type: application/json
 
 {
-    "firstName":"Sarah",
-    "lastName":"Birch",
-    "email":"test@gmail.com",
-    "favoriteColor":"Green",
-    "birthday":"12/12/20"
+    "firstName":"Madam",
+    "lastName":"Goodluck",
+    "email":"goodluck.jonathan@gmail.com",
+    "favoriteColor":"Purple",
+    "birthday":"12/12/1952"
 }
 ### DELETE contact
-DELETE http://localhost:8080/contacts/6220b775099269ff7b31ceab HTTP/1.1
+DELETE http://localhost:8080/contacts/68c52af215240954633bc8f7 HTTP/1.1
 
 // PRODUCTION Deploy
 ### Get all contacts
@@ -71,3 +71,6 @@ content-type: application/json
 
 ### DELETE contact
 DELETE https://cse341-instructor.herokuapp.com/contacts/6220e34083149913680f9a64 HTTP/1.1
+
+### 404 route not found
+GET http://localhost:8080/abc_xyz
